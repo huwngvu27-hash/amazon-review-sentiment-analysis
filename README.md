@@ -43,7 +43,7 @@ A 3-class sentiment classifier (**Negative / Neutral / Positive**) for Amazon pr
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/amazon-review-sentiment-analysis.git
+git clone https://github.com/huwngvu27-hash/amazon-review-sentiment-analysis.git
 cd amazon-review-sentiment-analysis
 pip install -r requirements.txt
 cd notebooks
